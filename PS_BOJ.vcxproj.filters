@@ -2756,6 +2756,33 @@
     <ClCompile Include="1. Bronze\Bronze 3\[B3] 35261 피갤컵 들어왔으면 이 글부터 봐라.cpp" />
     <ClCompile Include="1. Bronze\Bronze 5\[B5] 34297 Parking Pandemonium.cpp" />
     <ClCompile Include="1. Bronze\Bronze 5\[B5] 34411 M-Climb.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 09287 Jenga.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 10934 SHA.py" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 12572 Rope Intranet %28Large%29.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 12604 Store Credit %28Large%29.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13280 Selection of Participants of an Experiment.cpp" />
+    <ClCompile Include="3. Gold\Gold 5\[G5] 01025 제곱수 찾기.cpp" />
+    <ClCompile Include="3. Gold\Gold 4\[G4] 01027 고층 건물.cpp" />
+    <ClCompile Include="3. Gold\Gold 1\[G1] 01029 그림 교환 [1].cpp" />
+    <ClCompile Include="3. Gold\Gold 1\[G1] 01029 그림 교환 [2].cpp" />
+    <ClCompile Include="3. Gold\Gold 3\[G3] 01030 프렉탈 평면.cpp" />
+    <ClCompile Include="3. Gold\Gold 4\[G4] 01034 램프.cpp" />
+    <ClCompile Include="3. Gold\Gold 2\[G2] 01036 36진수.cpp" />
+    <ClCompile Include="3. Gold\Gold 5\[G5] 01052 물병.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13288 A New Alphabet.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13462 Battle Simulation.cpp" />
+    <ClCompile Include="3. Gold\Gold 1\[G1] 01053 팰린드롬 공장.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 10935 BASE64 인코딩.py" />
+    <ClCompile Include="3. Gold\Gold 4\[G4] 34693 마법소녀 코이.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13587 huaauhahhuahau.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13604 Jogo de Estratégia.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 32762 더치 페이.cpp" />
+    <ClCompile Include="3. Gold\Gold 3\[G3] 02024 선분 덮기.cpp" />
+    <ClCompile Include="4. Platinum\Platinum 5\[P5] 11563 연돌이와 고잠녀.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13655 Guarda Costeira.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 34510 초콜릿 우유가 좋아.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 33869 일기 암호화하기.cpp" />
+    <ClCompile Include="3. Gold\Gold 5\[G5] 21758 꿀 따기.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="1. Bronze\Bronze 2\[B2] 08559 Potęga.py" />
