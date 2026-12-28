@@ -2784,11 +2784,38 @@
     <ClCompile Include="1. Bronze\Bronze 2\[B2] 34510 초콜릿 우유가 좋아.cpp" />
     <ClCompile Include="1. Bronze\Bronze 2\[B2] 33869 일기 암호화하기.cpp" />
     <ClCompile Include="3. Gold\Gold 5\[G5] 21758 꿀 따기.cpp" />
+<<<<<<< HEAD
 =======
     <ClCompile Include="1. Bronze\Bronze 2\[B2] 14790 Tidy Numbers %28Small%29.cpp" />
     <ClCompile Include="1. Bronze\Bronze 4\[B4] 34308 Abby%27s Absolutes.cpp" />
     <ClCompile Include="0. Unrated\[U0] 16075 악마의 유혹.txt" />
 >>>>>>> 14ffe90965dab96ea175ff1078bcfb04efdd8a7e
+=======
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13658 Revisão de Contrato.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13680 Dama.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13682 Loop Musical.cpp" />
+    <ClCompile Include="2. Silver\Silver 2\[S2] 01406 에디터.cpp" />
+    <ClCompile Include="2. Silver\Silver 2\[S2] 10799 쇠막대기.cpp" />
+    <ClCompile Include="2. Silver\Silver 3\[S3] 17952 과제는 끝나지 않아!.cpp" />
+    <ClCompile Include="2. Silver\Silver 3\[S3] 34926 공룡 게임.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13772 Holes.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13774 Palindromes.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 5\[B5] 34424 Flatter Land.cpp" />
+    <ClCompile Include="2. Silver\Silver 2\[S2] 27497 알파벳 블록.cpp" />
+    <ClCompile Include="3. Gold\Gold 4\[G4] 30024 옥수수밭.cpp" />
+    <ClCompile Include="2. Silver\Silver 1\[S1] 27211 도넛 행성.cpp" />
+    <ClCompile Include="4. Platinum\Platinum 2\![P2] 01428 다각형의 개수.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13690 Jogo do Bicho.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 2\[B2] 13776 Alpha Puzzle.cpp" />
+    <ClCompile Include="2. Silver\Silver 2\[S2] 24444 알고리즘 수업 - 너비 우선 탐색 1.cpp" />
+    <ClCompile Include="2. Silver\Silver 2\[S2] 24479 알고리즘 수업 - 깊이 우선 탐색 1.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 5\[B5] 34443 Hack-a-Holics.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 3\[B3] 18415 キャピタリゼーション %28Capitalization%29.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 4\[B4] 34400 민규의 서카디안 리듬.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 3\[B3] 34001 임스의 일일 퀘스트.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 3\[B3] 29190 Стражи.cpp" />
+    <ClCompile Include="1. Bronze\Bronze 3\[B3] 34021 [T] 스코어보드가 121분 남은 시점에서 프리즈되었습니다..cpp" />
+>>>>>>> 0935c49c1d1683a2a279abd894d2580ceb8d42ed
   </ItemGroup>
   <ItemGroup>
     <None Include="1. Bronze\Bronze 2\[B2] 08559 Potęga.py" />
